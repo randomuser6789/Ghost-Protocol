@@ -1,0 +1,23 @@
+{
+  "name": "Ghost Protocol",
+  "short_name": "Ghost",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#04111a",
+  "theme_color": "#04111a",
+  "description": "A premium futuristic mesh networking demo.",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
